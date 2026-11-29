@@ -1,6 +1,5 @@
 /* Tic Tac Toe - 2 player console game
    FOCP-I mini project
-   Compile: gcc -Wall tic_tac_toe.c -o tic_tac_toe
 */
 
 #include <stdio.h>
